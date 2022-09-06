@@ -55,3 +55,22 @@ HOLA('JUAN fecha es'||fecha);
 END;
 /
 ```
+
+Otro ejemplo con excecpcion
+
+
+```
+--Otro ejemplo
+DECLARE
+ l_right_now VARCHAR2(9);
+BEGIN
+ l_right_now := SYSDATE;
+ DBMS_OUTPUT.PUT_LINE (l_right_now);
+EXCEPTION
+ WHEN VALUE_ERROR
+ THEN
+ DBMS_OUTPUT.PUT_LINE(' El formato es muy pequeno '
+ || 'para esta feha!');
+END;
+/
+```
