@@ -43,3 +43,15 @@ HOLA('JUAN');
 END;
 /
 ```
+
+En este ejemplo no se declaran variables, si asi fuese seria algo asi:
+
+```
+DECLARE
+fecha varchar2(40);
+BEGIN
+fecha:=SYSDATE;
+HOLA('JUAN fecha es'||fecha);
+END;
+/
+```
