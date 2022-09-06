@@ -2,7 +2,7 @@
 PL SQL es un lenguajes basado en procedimental, basado en SQL. Es un lenguaje altamente estructurado y en el caso de Oracle, está totalmente integrado a la base de datos y permite el desarrollo de sistemas data-centrico, en donde la lógica del sistema esta centrado en la base de datos, ya que  PL SQL es un lenguaje que permite estructuras logias a diferencia de SQL por sí solo.
 
 Las principales estructuras de PL SQL son:
-* BLOQUE PL SQL
+* BLOQUE PL SQL ANONIMOS
 * PROCEDIMIENTOS ALMACENADOS (STORED PROCEDURES)
 * DISPARADORES (TRIGGERS)
 * FUNCIONES
@@ -14,6 +14,7 @@ IS
 __seccion de declaracion
 BEGIN
 __codigo a ejecutarse
+
 EXCEPTION
 __seccion de excepciones
 END;
@@ -33,4 +34,12 @@ END;
 
 Nota:  LA EXCEPCION ES  OPCIONAL.
 
+Podemos ahora invocar ese procedimiento con un bloque anonimo.
+--lO INVOCAMOS CON UN BLOQUE ANONIMO (LOS PROCEDIMIENTOS SE PUEDEN INVOCAR EXTERNAMENTE, POR EJEMPLO DESDE JAVA
 
+```
+BEGIN
+HOLA('JUAN');
+END;
+/
+```
