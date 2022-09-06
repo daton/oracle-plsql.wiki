@@ -20,7 +20,7 @@ END;
 
 
 Ejemplo básico de un procedimiento almacenado. Mas adelante se daran detalles del mismo:
-``
+```
 CREATE OR REPLACE PROCEDURE HOLA( NOMBRE IN VARCHAR2)   --HEADER
 IS
 fecha DATE;  --DECLARACION
@@ -29,7 +29,7 @@ fecha:=SYSDATE-2;       --EJECUCION
 DBMS_OUTPUT.PUT_LINE(‘HOLA ‘||NOMBRE);
 END;
 /
-``
+```
 
 Nota:  LA EXCEPCION ES  OPCIONAL.
 
