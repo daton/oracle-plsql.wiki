@@ -76,4 +76,7 @@ EXCEPTION
 END;
 /
 ```
+
+La siguiente tabla muestra los principales caracteres usados en PL SQL.
+
 ![image](https://user-images.githubusercontent.com/5386847/189134630-1bb1819c-e06e-4ea1-bd65-791679fab367.png)
