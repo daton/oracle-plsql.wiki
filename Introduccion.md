@@ -83,7 +83,9 @@ La siguiente tabla muestra los principales caracteres usados en PL SQL.
 
 En el caso de los identificadores para  variables, en PL SQL no se hace distincion entre mayusculas y minusculas, como curre en otros lenguajes. Las siguientes son reglas para identificadores.
 * Pueden tener hasta 30 caracteres de longitud
-* Deben empezr con una letra
+* Deben empezar con una letra
 * Pueden contener # $ y _
 * No pueden contener espacios en los nombres
+
+
 
