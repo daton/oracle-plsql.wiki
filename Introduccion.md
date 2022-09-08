@@ -34,6 +34,8 @@ END;
 
 Nota:  LA EXCEPCION ES  OPCIONAL.
 
+
+
 Podemos ahora invocar ese procedimiento con un bloque anonimo.
 --lO INVOCAMOS CON UN BLOQUE ANONIMO (LOS PROCEDIMIENTOS SE PUEDEN INVOCAR EXTERNAMENTE, POR EJEMPLO DESDE JAVA
 
@@ -74,3 +76,4 @@ EXCEPTION
 END;
 /
 ```
+![image](https://user-images.githubusercontent.com/5386847/189134630-1bb1819c-e06e-4ea1-bd65-791679fab367.png)
